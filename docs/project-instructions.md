@@ -1,5 +1,8 @@
 # Project Instructions
 
+Use with the [EPIC Workflows](https://professional-analytics.github.io/epic/).
+If your machine is not ready, complete [Setup](https://professional-analytics.github.io/setup/) first.
+
 ## Goal
 
 Apply **web document acquisition and information extraction**
@@ -8,14 +11,9 @@ and transform extracted information into structured data.
 
 Use an Extract, Validate, Transform, Load (EVTL) pipeline.
 
-## A. Set Up Machine
+## Explore the Example Project
 
-Complete [Workflow A: Set Up Machine](https://denisecase.github.io/pro-analytics-02/workflow-a-set-up-machine/)
-if your machine is not ready.
-
-## B. Explore Example Project
-
-Follow [Workflow B: Explore Example Project](https://denisecase.github.io/pro-analytics-02/workflow-b-explore-example-project/).
+Follow [E. Explore](https://professional-analytics.github.io/epic/explore/).
 
 Explore how the example:
 
@@ -32,39 +30,29 @@ are used to locate the required information.
 
 Consider what happens when an expected element is missing.
 
-## C. Start New Project
+## Perform a First Technical Modification
 
-Follow [Workflow C: Start New Project](https://denisecase.github.io/pro-analytics-02/workflow-c-start-new-project/).
+Follow [P. Perform](https://professional-analytics.github.io/epic/perform/).
 
 IMPORTANT: New repository name:
 **nlp-05-web-documents-custom**.
 
 VERIFY: You have completed git add-commit-push to GitHub at least twice.
 
-## D. Apply Skills
-
-Follow [Workflow D: Apply Skills](https://denisecase.github.io/pro-analytics-02/workflow-d-apply-skills/).
-
-**Your problem:** Extract and analyze metadata
-from an academic paper of your choice.
-
-Select a different paper from
-[arXiv](https://arxiv.org/).
-
-Keep the original `.py` files as working examples.
-Create and modify copies for your custom processing stages.
-
-Update the pipeline imports as needed
-so your custom implementation executes.
-
-### Progression 1. Your Project Works Like the Example
+### Your Project Works Like the Example
 
 Ensure your new custom project runs like the example.
 
 Verify that key files have been updated to use **your GitHub account** and
 the **new custom repository name**.
 
-### Progression 2. Make a Technical Modification
+### Make a Technical Modification
+
+Keep the original `.py` files as working examples.
+Create and modify copies for your custom processing stages.
+
+Update the pipeline imports as needed
+so your custom implementation executes.
 
 Add one new derived field to the Transform stage.
 
@@ -77,7 +65,15 @@ in the resulting DataFrame and CSV artifact.
 Explain how the field is calculated
 and what it measures.
 
-### Progression 3. Apply to a New Problem
+## Implement a Custom Project (Using These Techniques)
+
+Follow [I. Implement](https://professional-analytics.github.io/epic/implement/).
+
+**Your problem:** Extract and analyze metadata
+from an academic paper of your choice.
+
+Select a different paper from
+[arXiv](https://arxiv.org/).
 
 Apply the EVTL pipeline
 to your selected arXiv paper.
@@ -102,9 +98,9 @@ The goal is to understand how web documents
 can be converted into structured datasets
 using a reproducible pipeline.
 
-## E. Finalize Project
+## Communicate Results Professionally
 
-Follow [Workflow E: Finalize Project](https://denisecase.github.io/pro-analytics-02/workflow-e-finalize/).
+Follow [C. Communicate](https://professional-analytics.github.io/epic/communicate/).
 
 Use `docs/index.md` to report:
 
@@ -128,7 +124,7 @@ Include a clickable link to your repository and artifacts.
 - [ ] The custom EVTL pipeline processes your selected document.
 - [ ] The raw HTML and processed CSV artifacts are available.
 - [ ] All necessary commands are provided and work successfully.
-- [ ] Links to the Professional Python Guide (pro-analytics-02) remain unchanged.
+- [ ] Links to the EPIC Workflows remain unchanged.
 - [ ] Commit history shows **at least** the git add-commit-push history required in the instructions.
 
 ---

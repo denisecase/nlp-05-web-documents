@@ -1,14 +1,13 @@
 # ============================================================
 # CITATION.cff (How to cite this project)
 # ============================================================
-
-# REQ.UNIVERSAL: Professional open projects SHOULD include CITATION.cff.
-# WHY: Support correct citation and attribution.
-# ALT: Internal or private repositories may omit citation metadata.
-# CUSTOM: Update author, repository, license, and keyword fields as needed.
+# REQ: Professional open projects SHOULD include this file.
 # USAGE: See https://citation-file-format.github.io/ for details.
+# check with:
+# uvx cffconvert --validate
 
 cff-version: "1.2.0"
+message: "If you use this work, please cite it using the metadata in CITATION.cff."
 type: software
 
 title: "Web Mining and Applied NLP 05: Web Documents"
@@ -52,11 +51,9 @@ keywords:
   - python
   - git
   - github
-  - pre-commit
+  - prek
   - uv
   - ruff
   - pandas
   - beautifulsoup4
   - requests
-
-message: "If using this project, please cite it as described in this file."

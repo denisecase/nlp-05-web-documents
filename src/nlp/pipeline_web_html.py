@@ -41,7 +41,7 @@ Run from root project folder with:
 
 import logging
 
-from datafun_toolkit.logger import get_logger, log_header, log_path
+from privacy_logger.logger import get_logger, log_header, log_path
 
 from nlp.config import (
     DATA_PATH,

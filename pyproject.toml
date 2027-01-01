@@ -25,7 +25,7 @@ version = "0.1.0"
 
 dependencies = [
     # REQ.DEPS: External packages used by the project code.
-    "datafun-toolkit",
+    "privacy-logger",
     "ipykernel",       # WHY: Provides the Python kernel used by Jupyter notebooks.
     "ipython",         # WHY: Enhanced interactive Python shell used by notebook kernels.
     "requests",        # WHY: Simple HTTP client for retrieving web pages and APIs.
@@ -77,7 +77,7 @@ default-groups = "all"
 exclude-newer = "7 days"
 
 # WHY: Some releases must be usable immediately.
-exclude-newer-package = { datafun-toolkit = false, nlp = false }
+exclude-newer-package = { privacy-logger = false, nlp = false }
 
 
 # ============================================================

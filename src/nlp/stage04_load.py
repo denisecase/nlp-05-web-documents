@@ -17,8 +17,8 @@ Notes:
 import logging
 from pathlib import Path
 
-from datafun_toolkit.logger import log_path
 import pandas as pd
+from privacy_logger.logger import log_path
 
 # ============================================================
 # Section 2. Define Run Load Function

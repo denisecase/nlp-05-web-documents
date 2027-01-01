@@ -22,7 +22,7 @@ Notes:
 import logging
 from pathlib import Path
 
-from datafun_toolkit.logger import log_path
+from privacy_logger.logger import log_path
 import requests
 
 # ============================================================
