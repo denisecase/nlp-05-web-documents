@@ -2,7 +2,9 @@
 
 Web Mining and Applied NLP | Project 05 | Example Report
 
-## Overview
+## Example Project
+
+### Overview
 
 This project introduces web document acquisition
 and structured information extraction from HTML.
@@ -17,7 +19,7 @@ introduced in Module 4
 from structured JSON API responses
 to semi-structured HTML documents.
 
-## Tools and Methods
+### Tools and Methods
 
 The project uses:
 
@@ -49,7 +51,7 @@ subject categories, and submission information.
 It also calculates abstract word count
 and author count.
 
-## Verification
+### Verification
 
 A successful execution displays:
 
@@ -68,6 +70,25 @@ information from an HTML document.
 
 Automated tests provide additional verification
 of the pipeline's expected behavior.
+
+### Interpretation
+
+HTML documents are primarily designed
+for presentation in web browsers.
+
+Extracting structured information requires
+understanding the document's elements,
+attributes, and organization.
+
+Changes in page structure can affect
+validation and extraction results.
+
+Explicit validation and transformation stages
+help identify these problems
+and make web mining workflows more reproducible.
+
+The resulting structured text and metadata
+provide inputs for subsequent NLP analysis.
 
 ## Perform Initial Technical Modification
 
@@ -94,24 +115,38 @@ Replace this with a description of what you observed after making the change.
 Did it match your prediction?
 Briefly explain.
 
-## Interpretation
+## Custom Project
 
-HTML documents are primarily designed
-for presentation in web browsers.
+Complete the sections that fit this project.
+Leave the others for later.
 
-Extracting structured information requires
-understanding the document's elements,
-attributes, and organization.
+### Question
 
-Changes in page structure can affect
-validation and extraction results.
+Replace this with what you wanted to learn from the text.
 
-Explicit validation and transformation stages
-help identify these problems
-and make web mining workflows more reproducible.
+### Source
 
-The resulting structured text and metadata
-provide inputs for subsequent NLP analysis.
+Replace this with where the text came from and who wrote it.
+
+### Acquisition and Validation
+
+Replace this with how you collected the text and checked its structure.
+
+### Cleaning
+
+Replace this with your cleaning decisions and what they removed.
+
+### Exploration
+
+Replace this with the tokens, patterns, or measures you examined.
+
+### Findings
+
+Replace this with what you found. Include a chart or word cloud.
+
+### Limitations
+
+Replace this with what the results cannot tell you.
 
 ## Documentation Index
 

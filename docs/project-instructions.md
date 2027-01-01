@@ -48,8 +48,7 @@ the **new custom repository name**.
 
 ### Make a Technical Modification
 
-Keep the original `.py` files as working examples.
-Create and modify copies for your custom processing stages.
+Modify the processing stages in `src/nlp/` to fit your project.
 
 Update the pipeline imports as needed
 so your custom implementation executes.
